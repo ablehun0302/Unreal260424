@@ -14,6 +14,10 @@ class UNREAL260424_API UBaseAnimInstance : public UAnimInstance
 {
 	GENERATED_BODY()
 public:
-
+	virtual void NativeUpdateAnimation(float DeltaSeconds);
 	
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Data");
+	float Speed;
+	UPROPERTY(VisibleAnywhere, BlueprintReadOnly, Category = "Data");
+	float Direction;
 };
